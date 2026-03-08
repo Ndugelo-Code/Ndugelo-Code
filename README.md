@@ -32,7 +32,7 @@
 
 <p align="center">
   <a href="https://www.zaniaexplore.co.za">
-    <img src="https://raw.githubusercontent.com/Ndugelo-Code/Zania-Explore/main/public/assets/brand/Zania-Explore-logo.png" height="120" alt="Zania Explore Logo"/>
+    <img src="https://raw.githubusercontent.com/Ndugelo-Code/Zania-Explore/public/assets/brand/Zania-Explore-logo.png" height="120" alt="Zania Explore Logo"/>
   </a>
 </p>
 
